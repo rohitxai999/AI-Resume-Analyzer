@@ -1,0 +1,73 @@
+# =============================================================================
+# requirements.txt - Python Dependencies
+# =============================================================================
+# Install all dependencies with:
+#   pip install -r requirements.txt
+#
+# Run the app with:
+#   streamlit run app.py
+#
+# Sections:
+#   1. Web UI
+#   2. Core parsing libraries
+#   3. AI / NLP integrations  (uncomment when ready)
+#   4. Development & testing tools
+# =============================================================================
+
+
+# -----------------------------------------------------------------------------
+# 1. Web UI
+# -----------------------------------------------------------------------------
+
+# Streamlit — interactive data app framework used for the main UI
+streamlit==1.60.0
+
+
+# -----------------------------------------------------------------------------
+# 2. Core Parsing Libraries
+# -----------------------------------------------------------------------------
+
+# PDF text extraction — pure-Python, no native dependencies
+# Primary library used by resume_parser.parse_pdf_upload()
+pypdf==6.14.2
+
+# DOCX support — future: Word résumé parsing
+python-docx==1.1.2
+
+# Environment variable management — load .env for API keys
+python-dotenv==1.0.1
+
+
+# -----------------------------------------------------------------------------
+# 3. AI / NLP Integrations  (uncomment to activate)
+# -----------------------------------------------------------------------------
+
+# OpenAI GPT — narrative feedback, rewrite suggestions, job-match scoring
+# openai==1.35.7
+
+# Sentence Transformers — semantic similarity vs. a job description
+# sentence-transformers==3.0.1
+
+# spaCy — Named Entity Recognition for name/skill/org extraction
+# spacy==3.7.5
+
+# HuggingFace Transformers — local LLM inference
+# transformers==4.42.3
+# torch==2.3.1
+
+
+# -----------------------------------------------------------------------------
+# 4. Development & Testing
+# -----------------------------------------------------------------------------
+
+# Testing framework
+pytest==8.2.2
+
+# Code formatting
+black==24.4.2
+
+# Linting
+flake8==7.1.0
+
+# Type checking
+mypy==1.10.0
